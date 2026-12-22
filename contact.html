@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Razaspire</title>
+<meta name="description" content="Support, press, partnerships and security reports: support@razaspire.com.">
+<link rel="canonical" href="https://razaspire.com/contact.html">
+<meta property="og:title" content="Contact Razaspire">
+<meta property="og:description" content="Support, press, partnerships and security reports: support@razaspire.com.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://razaspire.com/contact.html">
+<meta property="og:image" content="https://razaspire.com/assets/razaspire-mark.png">
+<meta name="theme-color" content="#0b7a5c">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Razaspire home"><img src="assets/razaspire-wordmark.png" alt="Razaspire"></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav"><a href="index.html">Home</a><a href="vaultcode.html">VaultCode</a><a href="studio.html">Studio</a><a href="contact.html" aria-current="page">Contact</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="section">
+  <div class="wrap contact-strip">
+    <div>
+      <h2>Contact</h2>
+      <p>One address for everything: support for an app, a press question, a partnership idea or a security report. We read every message and usually reply within two working days.</p>
+    </div>
+    <a class="email" href="mailto:support@razaspire.com">support@razaspire.com</a>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap cols">
+    <div><h3>App support</h3><p>Start with the <a href="https://vaultcode.razaspire.com/">VaultCode support site</a>, which covers moving to a new phone, importing from other apps and cancelling a subscription. If that doesn't solve it, email us with your iPhone model and iOS version.</p></div>
+    <div><h3>Security</h3><p>If you believe you've found a vulnerability in one of our apps, email the address above with "Security" in the subject. We acknowledge reports within two working days and credit researchers who want it.</p></div>
+    <div><h3>Press and partnerships</h3><p>Logo files are on request. We're happy to talk about distribution, bundling or acquiring a product; please include what you have in mind in the first message.</p></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <img src="assets/razaspire-wordmark.png" alt="Razaspire">
+      <p>An independent software studio. Privacy-first apps for iPhone and the web.</p>
+    </div>
+    <div>
+      <ul>
+        <li><a href="vaultcode.html">VaultCode</a></li>
+        <li><a href="studio.html">Studio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li><a href="mailto:support@razaspire.com">support@razaspire.com</a></li>
+        <li><a href="https://github.com/razaspire" rel="noopener">GitHub</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+    <div class="legal">© 2026 Razaspire. Apple, iPhone, Face ID and App Store are trademarks of Apple Inc.</div>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
+  if (!b) return;
+  b.addEventListener('click', function () {
+    var open = n.classList.toggle('open');
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.textContent = open ? 'Close' : 'Menu';
+  });
+})();
+</script>
+</body>
+</html>

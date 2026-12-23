@@ -17,6 +17,11 @@ foreach (['name','brief','email','service'] as $key) {
 }
 $email = trim($d['email']);
 if (preg_match('/[\r\n<>,;]/', $email) || !filter_var($email,FILTER_VALIDATE_EMAIL)) finish(400);
+$waitlist = $d['service'] === 'App waitlist';
+if ($waitlist) {
+    $allowed = json_decode(file_get_contents(__DIR__.'/waitlists.json'), true);
+    if (!is_array($allowed) || !in_array($d['slug'] ?? null, $allowed, true)) finish(400);
+}
 $lock = fopen(sys_get_temp_dir().'/razaspire-'.hash('sha256',__DIR__.$_SERVER['REMOTE_ADDR']), 'c+');
 if (!$lock || !flock($lock, LOCK_EX)) finish(503);
 $now = time();
@@ -30,6 +35,7 @@ fclose($lock);
 $support = in_array($d['service'], ['App support','Product feedback'],true);
 $to = $support ? 'support@razaspire.com' : 'hello@razaspire.com';
 $subject = $support ? 'Razaspire app support' : ($d['service']==='Studio updates' ? 'Razaspire newsletter request' : 'Razaspire project inquiry');
+if ($waitlist) $subject = 'Razaspire waitlist ['.$d['slug'].']';
 $headers = ['From'=>'Razaspire Website <support@razaspire.com>', 'Reply-To'=>$email, 'MIME-Version'=>'1.0', 'Content-Type'=>'text/plain; charset=UTF-8','Content-Transfer-Encoding'=>'base64'];
 $msg = implode("\r\n\r\n",['Name: '.$d['name'],'Email: '.$email,'Service: '.$d['service'],$d['brief']]);
 finish(mail($to,$subject,chunk_split(base64_encode($msg)),$headers) ? 204 : 502);

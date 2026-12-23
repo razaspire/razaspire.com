@@ -1,6 +1,9 @@
 DirectoryIndex index.html index.php
 ErrorDocument 404 /404.html
 RewriteEngine On
+# Match legacy app slugs with or without a trailing slash.
+RewriteRule ^apps/[v]aultcode/?$ https://razaspire.com/apps/keyleaf/ [R=301,L,NC]
+RewriteRule ^apps/[v]aultcode/(support|privacy|terms)/?$ https://razaspire.com/apps/keyleaf/$1/ [R=301,L,NC]
 RewriteRule ^privacy\.html$ /privacy/ [R=301,L]
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\.razaspire\.com$ [NC]

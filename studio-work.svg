@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" font-family="Arial,sans-serif" fill="#123e34">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6f3ed"/></linearGradient>
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="210%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#00211e" flood-opacity=".32"/></filter>
+<g id="check"><circle r="9" fill="#147d62"/><path d="M-4 0l3 3 5-6" stroke="white" stroke-width="2" fill="none"/></g>
+</defs>
+<g stroke="#a6f6cd" opacity=".24" fill="none"><circle cx="279" cy="219" r="213"/><circle cx="279" cy="219" r="183"/></g>
+<g transform="translate(24 56) rotate(-3 222 150)" filter="url(#shadow)">
+<rect width="452" height="301" rx="19" fill="url(#bg)"/>
+<g fill="#97bdb1"><circle cx="22" cy="18" r="4"/><circle cx="36" cy="18" r="4"/><circle cx="50" cy="18" r="4"/></g>
+<rect x="119" y="10" width="204" height="17" rx="8" fill="#e4efe9"/>
+<text x="221" y="22" text-anchor="middle" font-size="11">Project workspace</text>
+<path d="M0 36H452" stroke="#c4dfd4"/>
+<text x="25" y="79" font-size="24" font-weight="bold">Release plan</text>
+<g font-size="12" fill="#54736b"><text x="27" y="110">Milestones</text><text x="156" y="110">Week 1</text><text x="226" y="110">Week 2</text><text x="296" y="110">Week 3</text></g>
+<path d="M148 119V281M218 119V281M288 119V281M358 119V281M24 119H427M24 159H427M24 199H427M24 239H427" fill="none" stroke="#d8e7e0"/>
+<g font-size="14" font-weight="bold"><text x="26" y="145">Discovery</text><text x="26" y="185">Prototype</text><text x="26" y="225">Development</text><text x="26" y="265">Testing</text></g>
+<rect x="153" y="128" width="52" height="22" rx="7" fill="#a6e9cd"/><rect x="182" y="168" width="85" height="22" rx="7" fill="#49ba95"/><rect x="234" y="208" width="123" height="22" rx="7" fill="#146852"/><rect x="296" y="248" width="86" height="22" rx="7" fill="#f6c177"/>
+</g>
+<g transform="translate(354 94) rotate(6 85 157)" filter="url(#shadow)">
+<rect width="170" height="318" rx="30" stroke="#9ebeb2" stroke-width="2" fill="#0c1c1a"/>
+<rect x="6" y="6" width="158" height="306" rx="25" fill="white"/>
+<rect x="60" y="12" width="50" height="13" rx="7" fill="#0c1c1a"/>
+<text x="21" y="57" font-size="19" font-weight="bold">My tasks</text>
+<rect x="19" y="71" width="132" height="91" rx="15" fill="#0d5948"/>
+<g fill="#fff"><text x="32" y="95" font-size="12">This week</text><text x="31" y="126" font-size="25" font-weight="bold">4 of 6</text></g>
+<rect x="32" y="140" width="105" height="6" rx="3" fill="#437f70"/><rect x="32" y="140" width="70" height="6" rx="3" fill="#96f5c1"/>
+<use href="#check" x="31" y="190"/><use href="#check" x="31" y="226"/><circle cx="31" cy="262" r="8" fill="none" stroke="#90b9ae" stroke-width="2"/>
+<g font-size="13"><text x="49" y="195">Map user flow</text><text x="49" y="231">Review design</text><text x="49" y="267">Test on device</text></g>
+<rect x="58" y="298" width="54" height="4" rx="2"/>
+</g></svg>

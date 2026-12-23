@@ -1,6 +1,7 @@
 :HL["/_next/static/css/a69a363e02716391.css","style"]
 :HL["/_next/static/css/3b03b77a65df7c4b.css","style"]
 :HL["/logo.webp","image"]
+:HL["/studio-work.svg","image"]
 :HL["/keyleaf.png","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
 0:{"b":"zmEk-UJY6FAalcw-x_QOD","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

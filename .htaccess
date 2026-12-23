@@ -1,6 +1,7 @@
 DirectoryIndex index.html index.php
 ErrorDocument 404 /404.html
 RewriteEngine On
+RewriteRule ^privacy\.html$ /privacy/ [R=301,L]
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\.razaspire\.com$ [NC]
 RewriteRule ^ https://razaspire.com%{REQUEST_URI} [L,R=301]
@@ -9,4 +10,9 @@ RewriteRule (^|/)\.git(/|$) - [F,L]
 <IfModule mod_headers.c>
 Header always set X-Content-Type-Options "nosniff"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000"
+Header always set X-Frame-Options "DENY"
+Header always set Content-Security-Policy "frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
 </IfModule>

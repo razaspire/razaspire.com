@@ -1,8 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://razaspire.com/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://razaspire.com/vaultcode.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://razaspire.com/studio.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://razaspire.com/contact.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://razaspire.com/privacy.html</loc><lastmod>2026-12-22</lastmod></url>
+<url>
+<loc>https://razaspire.com/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/apps/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/clients/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/support/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/guides/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/planner/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/process/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/studio/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/services/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/products/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/products/alpine-lake/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/products/team-calendar/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/contact/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/calculator/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/services/web/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/services/mobile/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/services/ai/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/services/design/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/services/integrations/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/services/launch/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/guides/web-or-mobile/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/guides/ai-support/</loc>
+</url>
+<url>
+<loc>https://razaspire.com/guides/modernize-software/</loc>
+</url>
 </urlset>

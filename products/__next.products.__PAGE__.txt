@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:I[6752,[],""]
+4:I[6982,[],""]
+9:"static/chunks/529-619d918603d6abc7.js"
+a:"static/chunks/867-d3ca2e285633ff4a.js"
+b:"static/chunks/621-42bb0efcc90dac24.js"
+c:"static/chunks/app/products/page-305012b210d04325.js"
+d:I[529,["529","$9","867","$a","621","$b","571","$c"],""]
+e:I[6621,["529","$9","867","$a","621","$b","571","$c"],"Demo"]
+f:I[9021,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[9021,[],"$13"]
+15:"MetadataBoundary"
+16:I[9021,[],"$15"]
+17:I[5160,[],"IconMark"]
+6:X
+6:C
+7:X
+8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","div",null,{"className":"intro innerHero","children":[["$","small",null,{"children":"Product lab"}],["$","h1",null,{"children":["Explore the"," ",["$","em",null,{"children":"prototypes"}]]}],["$","p",null,{"children":"Try a trail guide or plan a team meeting right in your browser. These interactive concepts use sample data."}]]}],["$","section",null,{"className":"projects","children":[false,["$","div",null,{"className":"pair","children":[["$","article","lake",{"children":[["$","$Ld",null,{"href":"/products/alpine-lake/","children":[["$","div",null,{"className":"picture","children":["$","img",null,{"src":"/lake.webp","loading":"lazy","alt":"Alpine Lake interface concept"}]}],["$","small",null,{"children":"Mobile concept"}],["$","h3",null,{"children":"Alpine Lake"}]]}],["$","p",null,{"children":"Save the trail details, switch off the simulated connection and see what stays available."}],["$","$Ld",null,{"className":"textlink","href":"/products/alpine-lake/","children":["Try the ","mobile"," prototype"]}]]}],["$","article","schedule",{"children":[["$","$Ld",null,{"href":"/products/team-calendar/","children":[["$","div",null,{"className":"picture","children":["$","img",null,{"src":"/schedule.webp","loading":"lazy","alt":"Team calendar interface concept"}]}],["$","small",null,{"children":"Web concept"}],["$","h3",null,{"children":"Team calendar"}]]}],["$","p",null,{"children":"Resolve a clash with a team meeting and book an open slot in a shared calendar."}],["$","$Ld",null,{"className":"textlink","href":"/products/team-calendar/","children":["Try the ","web"," prototype"]}]]}]]}]]}],["$","div",null,{"className":"wash","children":[["$","div",null,{"className":"intro","children":[["$","h2",null,{"children":"More interface experiments"}],["$","p",null,{"children":"Try a revenue dashboard, a habit tracker and a support assistant with sample data."}]]}],["$","$Le",null,{"initial":1}]]}],["$","section",null,{"children":[["$","h2",null,{"children":"Our publishing plans"}],["$","p",null,{"children":["These experiments use sample data. Find released software, store links and help in"," ",["$","a",null,{"className":"textlink","href":"/apps/","children":"our app directory"}],"."]}],["$","$Ld",null,{"href":"/contact/","className":"btn","children":"Start a project"}]]}]],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$7"}}]]
+1:[["children",{"s":"products","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Interactive product lab | Razaspire"}],["$","meta","1",{"name":"description","content":"Try interactive prototypes for offline trail guides, scheduling, dashboards, mobile habits and AI-assisted support. All examples use sample data."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","4",{"rel":"canonical","href":"https://razaspire.com/products/"}],["$","meta","5",{"property":"og:title","content":"Interactive product lab | Razaspire"}],["$","meta","6",{"property":"og:description","content":"Try interactive prototypes for offline trail guides, scheduling, dashboards, mobile habits and AI-assisted support. All examples use sample data."}],["$","meta","7",{"property":"og:url","content":"https://razaspire.com/products/"}],["$","meta","8",{"property":"og:site_name","content":"Razaspire"}],["$","meta","9",{"property":"og:image","content":"https://razaspire.com/lake.webp"}],["$","meta","10",{"property":"og:image:alt","content":"Interactive product lab"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Interactive product lab | Razaspire"}],["$","meta","14",{"name":"twitter:description","content":"Try interactive prototypes for offline trail guides, scheduling, dashboards, mobile habits and AI-assisted support. All examples use sample data."}],["$","meta","15",{"name":"twitter:image","content":"https://razaspire.com/lake.webp"}],["$","link","16",{"rel":"icon","href":"/favicon.png"}],["$","link","17",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L17","18",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$7"}},"u":"$@19","b":"luJ1Wi6BUmtNobcJm7Z7u"}
+11:null
+19:true
+7:300
+7:C
+5:"$undefined"
+18:"$undefined"
+12:"$undefined"

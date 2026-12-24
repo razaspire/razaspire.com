@@ -1,7 +1,7 @@
 :HL["/_next/static/css/a69a363e02716391.css","style"]
 :HL["/_next/static/css/3b03b77a65df7c4b.css","style"]
 :HL["/logo.webp","image"]
-:HL["/keyleaf.png","image"]
+:HL["/keyleaf-2026.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"parts","t":"oc","k":"","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"apps","h":262208,"c":"$Q2"}]]

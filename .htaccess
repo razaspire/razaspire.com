@@ -1,6 +1,11 @@
 DirectoryIndex index.html index.php
 ErrorDocument 404 /404.html
 RewriteEngine On
+# Retired Keyleaf host. Keep all studio and other hosts untouched.
+RewriteCond %{HTTP_HOST} ^keyleaf\.razaspire\.com(?::[0-9]+)?$ [NC]
+RewriteRule ^(support|privacy|terms)(?:\.html|/index\.html|/)?$ https://razaspire.com/apps/keyleaf/$1/ [R=301,L]
+RewriteCond %{HTTP_HOST} ^keyleaf\.razaspire\.com(?::[0-9]+)?$ [NC]
+RewriteRule ^(?!\.well-known/) https://razaspire.com/apps/keyleaf/ [R=301,L]
 # Match legacy app slugs with or without a trailing slash.
 RewriteRule ^apps/[v]aultcode/?$ https://razaspire.com/apps/keyleaf/ [R=301,L,NC]
 RewriteRule ^apps/[v]aultcode/(support|privacy|terms)/?$ https://razaspire.com/apps/keyleaf/$1/ [R=301,L,NC]
